@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-recruitment-flutter-mobile",
+    "name": "sdkwork-recruitment-flutter-mobile",
+    "displayName": "SDKWork Recruitment Flutter Mobile",
+    "description": "SDKWork Recruitment application initialized from the SDKWork scaffold.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-recruitment",
+    "appType": "APP_FLUTTER",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-recruitment",
+    "platform": "APP",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "mobile",
+    "framework": "flutter",
+    "runtimes": [
+      "APP",
+      "APP_ANDROID",
+      "APP_IOS"
+    ],
+    "deliveryModes": [
+      "DIRECT_DOWNLOAD"
+    ],
+    "defaultPlatform": "APP_ANDROID",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "APP",
+      "APP_ANDROID",
+      "APP_IOS"
+    ],
+    "installPlatforms": [
+      "APP",
+      "APP_ANDROID",
+      "APP_IOS"
+    ]
+  }
+}
