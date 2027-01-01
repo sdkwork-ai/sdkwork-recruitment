@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.sdkwork.recruitment.android.mobile"
+        applicationId = "com.sdkwork.recruitment.mobile"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
